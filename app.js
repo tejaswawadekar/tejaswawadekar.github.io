@@ -126,7 +126,7 @@ document.addEventListener('DOMContentLoaded', () => {
             'Petabyte-Scale ETL Pipelines',
             'AWS Bedrock & Claude GenAI Systems',
             'PySpark, Airflow & Snowflake Lakehouses',
-            'Pfizer Competitive Intelligence Architectures',
+            'Enterprise Intelligence Architectures',
             'Serverless Cloud Cost Optimization'
         ];
 
@@ -291,7 +291,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (messageInput && ghostOverlay && ghostCompletion && tabSuggestionBadge) {
         // Rich Library of contextual and proactive prompt completions
         const suggestionPool = [
-            "Hi Tejaswa, I came across your impressive data engineering work at Pfizer and would love to discuss a Senior Data Engineer opportunity with our team.",
+            "Hi Tejaswa, I came across your impressive data engineering work at Sigmoid for the Pfizer project and would love to discuss a Senior Data Engineer opportunity with our team.",
             "Hi Tejaswa, I reviewed your multi-agent AI architectures and would like to explore a consulting collaboration on an Agentic AI / AWS Bedrock project.",
             "Hi Tejaswa, we are looking for deep expertise in PySpark, Snowflake, and real-time ETL pipelines. Are you available for a discussion?",
             "Hi Tejaswa, I love your portfolio and would like to schedule a 15-minute quick call to connect and exchange thoughts on modern data stacks.",
