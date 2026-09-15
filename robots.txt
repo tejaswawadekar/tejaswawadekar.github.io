@@ -1,0 +1,9 @@
+# Robots.txt for Tejaswa Wadekar Portfolio
+# Allow all search engine crawlers to crawl and index all content
+
+User-agent: *
+Allow: /
+
+# Host & Sitemap specification
+Host: https://tejaswawadekar.com
+Sitemap: https://tejaswawadekar.com/sitemap.xml

@@ -7,17 +7,40 @@
     
     <!-- Meta & SEO -->
     <meta name="description" content="Portfolio of Tejaswa Wadekar - SDE-2 Data Engineer & Agentic AI Architect with 5+ years of experience in AWS Cloud, Bedrock GenAI, PySpark, Snowflake, and Big Data Pipelines.">
-    <meta name="keywords" content="Tejaswa Wadekar, Data Engineer, Agentic AI, AWS Bedrock, PySpark, Snowflake, Apache Airflow, Big Data, Cloud Architect">
+    <meta name="keywords" content="Tejaswa Wadekar, Data Engineer, Agentic AI, AWS Bedrock, PySpark, Snowflake, Apache Airflow, Big Data, Cloud Architect, Sigmoid, Pune">
     <meta name="author" content="Tejaswa Wadekar">
-    
-    <!-- Open Graph / Social -->
-    <meta property="og:title" content="Tejaswa Wadekar | Senior Data Engineer & Agentic AI Architect">
-    <meta property="og:description" content="5+ Years building Petabyte-scale ETL pipelines, Multi-Agent RAG architectures & Cloud Solutions.">
-    <meta property="og:image" content="picture.jpeg">
-    <meta property="og:type" content="website">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="googlebot" content="index, follow">
+    <meta name="theme-color" content="#030712">
 
-    <!-- Favicon -->
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://tejaswawadekar.com/">
+
+    <!-- Open Graph / Facebook / LinkedIn / Social -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Tejaswa Wadekar Portfolio">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:url" content="https://tejaswawadekar.com/">
+    <meta property="og:title" content="Tejaswa Wadekar | Senior Data Engineer & Agentic AI Architect">
+    <meta property="og:description" content="5+ Years building Petabyte-scale ETL pipelines, Multi-Agent RAG architectures & Cloud Solutions. SDE-2 at Sigmoid.">
+    <meta property="og:image" content="https://tejaswawadekar.com/picture.jpeg">
+    <meta property="og:image:secure_url" content="https://tejaswawadekar.com/picture.jpeg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="800">
+    <meta property="og:image:height" content="800">
+    <meta property="og:image:alt" content="Tejaswa Wadekar - Senior Data Engineer & Agentic AI Architect">
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://tejaswawadekar.com/">
+    <meta name="twitter:title" content="Tejaswa Wadekar | Senior Data Engineer & Agentic AI Architect">
+    <meta name="twitter:description" content="5+ Years building Petabyte-scale ETL pipelines, Multi-Agent RAG architectures & Cloud Solutions. SDE-2 at Sigmoid.">
+    <meta name="twitter:image" content="https://tejaswawadekar.com/picture.jpeg">
+    <meta name="twitter:image:alt" content="Tejaswa Wadekar">
+
+    <!-- Favicon & Icons -->
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="apple-touch-icon" href="favicon.svg">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -30,22 +53,77 @@
     <!-- Custom CSS -->
     <link rel="stylesheet" href="styles.css">
 
-    <!-- Schema.org JSON-LD -->
+    <!-- Schema.org JSON-LD Structured Data -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Tejaswa Wadekar",
-      "jobTitle": "SDE-2 Data Engineer & Agentic AI Architect",
-      "email": "wadekartj@gmail.com",
-      "telephone": "+919689672625",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Pune",
-        "addressCountry": "India"
-      },
-      "alumniOf": "D. Y. Patil College of Engineering",
-      "knowsAbout": ["Data Engineering", "Cloud Computing", "AWS", "Agentic AI", "Apache Spark", "Snowflake", "Generative AI", "Bedrock"]
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://tejaswawadekar.com/#website",
+          "url": "https://tejaswawadekar.com/",
+          "name": "Tejaswa Wadekar Portfolio",
+          "description": "Senior Data Engineer & Agentic AI Architect Portfolio",
+          "publisher": {
+            "@id": "https://tejaswawadekar.com/#person"
+          }
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://tejaswawadekar.com/#profilepage",
+          "url": "https://tejaswawadekar.com/",
+          "name": "Tejaswa Wadekar | Senior Data Engineer & Agentic AI Architect",
+          "isPartOf": {
+            "@id": "https://tejaswawadekar.com/#website"
+          },
+          "mainEntity": {
+            "@id": "https://tejaswawadekar.com/#person"
+          }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://tejaswawadekar.com/#person",
+          "name": "Tejaswa Wadekar",
+          "jobTitle": "SDE-2 Data Engineer & Agentic AI Architect",
+          "description": "Senior Data Engineer with 5+ years of experience designing petabyte-scale distributed data pipelines and enterprise Agentic AI architectures on AWS & Snowflake.",
+          "url": "https://tejaswawadekar.com/",
+          "image": "https://tejaswawadekar.com/picture.jpeg",
+          "email": "mailto:wadekartj@gmail.com",
+          "telephone": "+919689672625",
+          "worksFor": {
+            "@type": "Organization",
+            "name": "Sigmoid"
+          },
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Pune",
+            "addressCountry": "India"
+          },
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "D. Y. Patil College of Engineering"
+          },
+          "sameAs": [
+            "https://www.linkedin.com/in/tejaswawadekar/",
+            "https://github.com/tejaswawadekar",
+            "https://leetcode.com/tejaswawadekar/"
+          ],
+          "knowsAbout": [
+            "Data Engineering",
+            "Agentic AI",
+            "AWS Bedrock",
+            "PySpark",
+            "Snowflake",
+            "Apache Airflow",
+            "Apache Spark",
+            "Big Data Pipelines",
+            "Cloud Architecture",
+            "Python",
+            "SQL",
+            "ETL Pipeline Design"
+          ]
+        }
+      ]
     }
     </script>
 </head>
@@ -130,9 +208,9 @@
                     <div class="hero-social-links">
                         <span class="social-label">Connect:</span>
                         <a href="mailto:wadekartj@gmail.com" class="social-icon" title="Send Direct Email" aria-label="Send Direct Email"><i class="fa-solid fa-envelope"></i></a>
-                        <a href="https://www.linkedin.com/in/tejaswawadekar/" target="_blank" rel="noopener" class="social-icon" title="LinkedIn Profile" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-                        <a href="https://github.com/tejaswawadekar" target="_blank" rel="noopener" class="social-icon" title="GitHub Profile" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-                        <a href="https://leetcode.com/tejaswawadekar/" target="_blank" rel="noopener" class="social-icon" title="LeetCode Profile" aria-label="LeetCode"><i class="fa-solid fa-code"></i></a>
+                        <a href="https://www.linkedin.com/in/tejaswawadekar/" target="_blank" rel="noopener noreferrer" class="social-icon" title="LinkedIn Profile" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://github.com/tejaswawadekar" target="_blank" rel="noopener noreferrer" class="social-icon" title="GitHub Profile" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://leetcode.com/tejaswawadekar/" target="_blank" rel="noopener noreferrer" class="social-icon" title="LeetCode Profile" aria-label="LeetCode"><i class="fa-solid fa-code"></i></a>
                         <a href="tel:+919689672625" class="social-icon" title="Phone Call" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
                     </div>
                 </div>
@@ -876,9 +954,9 @@
             <div class="footer-right">
                 <div class="footer-socials">
                     <a href="mailto:wadekartj@gmail.com" title="Email" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
-                    <a href="https://www.linkedin.com/in/tejaswawadekar/" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-                    <a href="https://github.com/tejaswawadekar" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-                    <a href="https://leetcode.com/tejaswawadekar/" target="_blank" rel="noopener" title="LeetCode" aria-label="LeetCode"><i class="fa-solid fa-code"></i></a>
+                    <a href="https://www.linkedin.com/in/tejaswawadekar/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://github.com/tejaswawadekar" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://leetcode.com/tejaswawadekar/" target="_blank" rel="noopener noreferrer" title="LeetCode" aria-label="LeetCode"><i class="fa-solid fa-code"></i></a>
                     <a href="tel:+919689672625" title="Call" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
                 </div>
             </div>
