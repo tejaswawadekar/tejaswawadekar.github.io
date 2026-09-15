@@ -5,5 +5,5 @@ User-agent: *
 Allow: /
 
 # Host & Sitemap specification
-Host: https://tejaswawadekar.com
-Sitemap: https://tejaswawadekar.com/sitemap.xml
+Host: https://tejaswawadekar.github.io
+Sitemap: https://tejaswawadekar.github.io/sitemap.xml

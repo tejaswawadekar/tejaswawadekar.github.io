@@ -9,12 +9,12 @@
 
     <!-- Homepage -->
     <url>
-        <loc>https://tejaswawadekar.com/</loc>
+        <loc>https://tejaswawadekar.github.io/</loc>
         <lastmod>2026-09-15</lastmod>
         <changefreq>monthly</changefreq>
         <priority>1.0</priority>
         <image:image>
-            <image:loc>https://tejaswawadekar.com/picture.jpeg</image:loc>
+            <image:loc>https://tejaswawadekar.github.io/picture.jpeg</image:loc>
             <image:title>Tejaswa Wadekar - Senior Data Engineer &amp; Agentic AI Architect</image:title>
             <image:caption>Tejaswa Wadekar Portfolio Profile Picture</image:caption>
         </image:image>
